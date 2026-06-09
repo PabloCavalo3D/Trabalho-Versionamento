@@ -1,0 +1,9 @@
+Uma Branch é uma ramificação de um projeto, copiando o projeto em outro lugar, para mudar ou atualizar coisas novas sem mudar a versao original em si, ou seja, sem mudar a principal que esta sendo usada pelos outros.
+
+no dia a dia do desenvolvimento é importante por conseguir organizar melhor o projeto, mudando e testando ele sem ter risco de danificar a versão original, alem de deixar diversos usuarios ajudarem no projeto
+
+1: Um jogo ja lançado apresenta um bug em uma das lutas de bosses, uma branch consegue ajudar em tentar corrigir o bug e testar as mudanças sem afetar o publico
+
+2: Esse mesmo jogo quer adicionar um item novo, ele usa a branch, faz tudo do item, e testa ele para ver se esta justo para entrar no jogo
+
+3: Quando jogo fizer sucesso, precisa de uma equipe maior, o que pode levar a  brigas internas, se cada um tiver uma copia e fazerem sua função na branch de cada, evita conflitos e brigas
